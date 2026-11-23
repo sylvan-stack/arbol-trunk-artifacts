@@ -5,9 +5,9 @@ role: authored
 
 ## <before private_dir>
 
-Reason: The independent Trunk readers must require the active layout while retaining the same lock and generation checks.
+Reason: Admit only the exact authorized Steady successor and preserve format-2 assignment through settlement.
 
-Origins: ARC-5.6 · Intention i-68423448 · 2026-11-19
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-3dcdf130 · 2026-11-23
 
 ## Admission
 
@@ -35,9 +35,9 @@ Origins: STE-0.16 · Intention i-add752b8 · 2026-11-19
 
 ## Lease
 
-Reason: Give Steady its own checkout entry and single-Driver runtime for the phased Exchange
+Reason: Admit only the exact authorized Steady successor and preserve format-2 assignment through settlement.
 
-Origins: STE-0.16 · Intention i-add752b8 · 2026-11-19
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-3dcdf130 · 2026-11-23
 
 ## Lease.require
 
@@ -47,9 +47,9 @@ Origins: STE-0.16 · Intention i-add752b8 · 2026-11-19
 
 ## State
 
-Reason: Give Steady its own checkout entry and single-Driver runtime for the phased Exchange
+Reason: Admit only the exact authorized Steady successor and preserve format-2 assignment through settlement.
 
-Origins: STE-0.16 · Intention i-add752b8 · 2026-11-19
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-3dcdf130 · 2026-11-23
 
 ## checked_source
 
@@ -65,9 +65,9 @@ Origins: STE-0.16 · Intention i-add752b8 · 2026-11-19
 
 ## directory_lease
 
-Reason: Give Steady its own checkout entry and single-Driver runtime for the phased Exchange
+Reason: Admit only the exact authorized Steady successor and preserve format-2 assignment through settlement.
 
-Origins: STE-0.16 · Intention i-add752b8 · 2026-11-19
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-3dcdf130 · 2026-11-23
 
 ## lock
 
@@ -89,7 +89,13 @@ Origins: STE-0.16 · Intention i-add752b8 · 2026-11-19
 
 ## read_state
 
-Reason: The independent Trunk readers must require the active layout while retaining the same lock and generation checks.
+Reason: Admit only the exact authorized Steady successor and preserve format-2 assignment through settlement.
 
-Origins: ARC-5.6 · Intention i-68423448 · 2026-11-19
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-3dcdf130 · 2026-11-23
+
+## unique_pairs
+
+Reason: Admit only the exact authorized Steady successor and preserve format-2 assignment through settlement.
+
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-3dcdf130 · 2026-11-23
 
