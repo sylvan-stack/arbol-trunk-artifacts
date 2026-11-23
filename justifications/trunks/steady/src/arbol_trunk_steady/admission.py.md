@@ -7,7 +7,7 @@ role: authored
 
 Reason: Admit only the exact authorized Steady successor and preserve format-2 assignment through settlement.
 
-Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-3dcdf130 · 2026-11-23
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-400e7f8a · 2026-11-23
 
 ## Admission
 
@@ -37,7 +37,7 @@ Origins: STE-0.16 · Intention i-add752b8 · 2026-11-19
 
 Reason: Admit only the exact authorized Steady successor and preserve format-2 assignment through settlement.
 
-Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-3dcdf130 · 2026-11-23
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-400e7f8a · 2026-11-23
 
 ## Lease.require
 
@@ -49,7 +49,7 @@ Origins: STE-0.16 · Intention i-add752b8 · 2026-11-19
 
 Reason: Admit only the exact authorized Steady successor and preserve format-2 assignment through settlement.
 
-Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-3dcdf130 · 2026-11-23
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-400e7f8a · 2026-11-23
 
 ## checked_source
 
@@ -67,7 +67,7 @@ Origins: STE-0.16 · Intention i-add752b8 · 2026-11-19
 
 Reason: Admit only the exact authorized Steady successor and preserve format-2 assignment through settlement.
 
-Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-3dcdf130 · 2026-11-23
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-400e7f8a · 2026-11-23
 
 ## lock
 
@@ -91,11 +91,11 @@ Origins: STE-0.16 · Intention i-add752b8 · 2026-11-19
 
 Reason: Admit only the exact authorized Steady successor and preserve format-2 assignment through settlement.
 
-Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-3dcdf130 · 2026-11-23
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-400e7f8a · 2026-11-23
 
 ## unique_pairs
 
 Reason: Admit only the exact authorized Steady successor and preserve format-2 assignment through settlement.
 
-Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-3dcdf130 · 2026-11-23
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-400e7f8a · 2026-11-23
 
