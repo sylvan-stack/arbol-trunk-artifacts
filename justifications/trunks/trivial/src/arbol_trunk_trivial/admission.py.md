@@ -35,9 +35,9 @@ Origins: ARC-4.4 · Intention i-4911695f · 2026-11-12
 
 ## Lease
 
-Reason: Read the same installation lease protocol from the independently packaged Trivial Trunk.
+Reason: Authorize Trivial format 2 under its exact writer lease and preserve exact settlement
 
-Origins: ARC-4.4 · Intention i-4911695f · 2026-11-12
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-28b95973 · 2026-11-23
 
 ## Lease.require
 
@@ -47,9 +47,9 @@ Origins: ARC-4.4 · Intention i-4911695f · 2026-11-12
 
 ## State
 
-Reason: Read the same installation lease protocol from the independently packaged Trivial Trunk.
+Reason: Authorize Trivial format 2 under its exact writer lease and preserve exact settlement
 
-Origins: ARC-4.4 · Intention i-4911695f · 2026-11-12
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-28b95973 · 2026-11-23
 
 ## checked_source
 
@@ -65,9 +65,9 @@ Origins: ARC-4.4 · Intention i-4911695f · 2026-11-12
 
 ## directory_lease
 
-Reason: Read the same installation lease protocol from the independently packaged Trivial Trunk.
+Reason: Authorize Trivial format 2 under its exact writer lease and preserve exact settlement
 
-Origins: ARC-4.4 · Intention i-4911695f · 2026-11-12
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-28b95973 · 2026-11-23
 
 ## lock
 
@@ -89,9 +89,9 @@ Origins: ARC-4.4 · Intention i-4911695f · 2026-11-12
 
 ## read_state
 
-Reason: The independent Trunk readers must require the active layout while retaining the same lock and generation checks.
+Reason: Authorize Trivial format 2 under its exact writer lease and preserve exact settlement
 
-Origins: ARC-5.6 · Intention i-68423448 · 2026-11-19
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-28b95973 · 2026-11-23
 
 ## runtime_folder
 
@@ -101,7 +101,13 @@ Removed by Intention i-af5ae4bb · 2026-11-19
 
 ## <before private_dir>
 
-Reason: The independent Trunk readers must require the active layout while retaining the same lock and generation checks.
+Reason: Authorize Trivial format 2 under its exact writer lease and preserve exact settlement
 
-Origins: ARC-5.6 · Intention i-68423448 · 2026-11-19
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-28b95973 · 2026-11-23
+
+## unique_pairs
+
+Reason: Authorize Trivial format 2 under its exact writer lease and preserve exact settlement
+
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-28b95973 · 2026-11-23
 

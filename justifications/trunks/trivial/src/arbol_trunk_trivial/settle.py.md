@@ -17,9 +17,9 @@ Origins: ARC-4.1, ARC-4.3 · Intention i-bdc3ba5d · 2026-11-12
 
 ## open_settlement
 
-Reason: Verify the stored assignment and terminal result before removing its recoverable folder
+Reason: Authorize Trivial format 2 under its exact writer lease and preserve exact settlement
 
-Origins: ARC-4.6 · Intention i-ffc21e70 · 2026-11-12
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-28b95973 · 2026-11-23
 
 ## settle_exchange
 

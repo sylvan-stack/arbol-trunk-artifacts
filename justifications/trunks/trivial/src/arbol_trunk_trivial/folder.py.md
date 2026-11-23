@@ -5,7 +5,7 @@ role: authored
 
 ## <before ordered>
 
-Reason: Persist rootless UUID receipts and retain folders while acceptance is uncertain
+Reason: Authorize Trivial format 2 under its exact writer lease and preserve exact settlement
 
-Origins: ARC-4.6 · Intention i-3db5eff8 · 2026-11-12
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-28b95973 · 2026-11-23
 

@@ -17,13 +17,13 @@ Removed by Intention i-b77149ed · 2026-11-12
 
 ## start
 
-Reason: Use the private handoff generation for this run only and keep it out of the Driver's environment.
+Reason: Authorize Trivial format 2 under its exact writer lease and preserve exact settlement
 
-Origins: ARC-4.4 · Intention i-c0d9a8c6 · 2026-11-12
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-28b95973 · 2026-11-23
 
 ## <before start>
 
-Reason: Require a live generation permit and verify the installed ledger in the actual acceptance transaction.
+Reason: Authorize Trivial format 2 under its exact writer lease and preserve exact settlement
 
-Origins: ARC-4.4, ARC-4.8 · Intention i-61a2dc12 · 2026-11-12
+Origins: RCT-0.17, RCT-1.13, RCT-2.24 · Intention i-28b95973 · 2026-11-23
 
